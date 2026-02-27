@@ -11,6 +11,12 @@ params:
   author: "Rahul Devikar"
   keywords: ["AI Agents", "Open Source", "Python", "Microsoft", "SDK", "Cloud", "Distributed Systems"]
 
+  assets:
+    favicon: "/favicon.svg"
+    favicon16x16: "/favicon.svg"
+    favicon32x32: "/favicon.svg"
+    apple_touch_icon: "/favicon.svg"
+
   # Home page profile mode
   profileMode:
     enabled: true
@@ -21,15 +27,6 @@ params:
     imageWidth: 160
     imageHeight: 160
     imageTitle: "Rahul Devikar"
-    buttons:
-      - name: "🔧 Open Source"
-        url: /opensource/
-      - name: "🚀 Projects"
-        url: /projects/
-      - name: "📝 Blog"
-        url: /posts/
-      - name: "📄 CV"
-        url: /cv/
 
   # Social icons
   socialIcons:
@@ -80,15 +77,24 @@ menu:
     - name: Projects
       url: /projects/
       weight: 3
+    - name: GitHub
+      url: /github/
+      weight: 4
     - name: Blog
       url: /posts/
-      weight: 4
+      weight: 5
+    - name: Now
+      url: /now/
+      weight: 6
+    - name: Press
+      url: /press/
+      weight: 7
     - name: CV
       url: /cv/
-      weight: 5
+      weight: 8
     - name: Search
       url: /search/
-      weight: 6
+      weight: 9
 
 outputs:
   home:

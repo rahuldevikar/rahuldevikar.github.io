@@ -10,7 +10,7 @@ I believe in building in the open. Software that millions of developers depend o
 
 ---
 
-## 🐍 Python Packaging & Tooling
+## Python Packaging & Tooling
 
 ### tox — Contributor
 
@@ -39,17 +39,17 @@ I believe in building in the open. Software that millions of developers depend o
 
 ---
 
-## 🤖 Microsoft Agent 365 — Lead Maintainer
+## Microsoft Agent 365 — Lead Maintainer
 
 As the lead contributor and maintainer, I ship the SDKs that developers use to build AI agents on Microsoft's platform:
 
 | Repository | Language | Stars |
 |-----------|----------|-------|
-| [Agent365-dotnet](https://github.com/microsoft/Agent365-dotnet) | C# / .NET | ⭐ 14 |
-| [Agent365-nodejs](https://github.com/microsoft/Agent365-nodejs) | TypeScript / Node.js | ⭐ 16 |
-| [Agent365-python](https://github.com/microsoft/Agent365-python) | Python | ⭐ 24 |
-| [Agent365-Samples](https://github.com/microsoft/Agent365-Samples) | Multi-language | ⭐ 42 |
-| [Agent365-devTools](https://github.com/microsoft/Agent365-devTools) | C# CLI | ⭐ 21 |
+| [Agent365-dotnet](https://github.com/microsoft/Agent365-dotnet) | C# / .NET | 14 |
+| [Agent365-nodejs](https://github.com/microsoft/Agent365-nodejs) | TypeScript / Node.js | 16 |
+| [Agent365-python](https://github.com/microsoft/Agent365-python) | Python | 24 |
+| [Agent365-Samples](https://github.com/microsoft/Agent365-Samples) | Multi-language | 42 |
+| [Agent365-devTools](https://github.com/microsoft/Agent365-devTools) | C# CLI | 21 |
 
 **Key work:**
 - Architected the cross-platform SDK surface across .NET, Python, and Node.js
@@ -60,7 +60,7 @@ As the lead contributor and maintainer, I ship the SDKs that developers use to b
 
 ---
 
-## 📚 JOSS — Peer Reviewer
+## JOSS — Peer Reviewer
 
 I serve as a reviewer for the [**Journal of Open Source Software (JOSS)**](https://joss.theoj.org/), reviewing open source research software for academic rigor, documentation quality, and community impact.
 
@@ -69,7 +69,7 @@ I serve as a reviewer for the [**Journal of Open Source Software (JOSS)**](https
 
 ---
 
-## 📊 By the Numbers
+## By the Numbers
 
 | Metric | Count |
 |--------|-------|
@@ -80,7 +80,7 @@ I serve as a reviewer for the [**Journal of Open Source Software (JOSS)**](https
 
 ---
 
-## 🌍 Exploring & Targeting Next
+## Exploring & Targeting Next
 
 I'm actively exploring contributions to more core Python packages and broader open source projects. Some areas I'm interested in:
 

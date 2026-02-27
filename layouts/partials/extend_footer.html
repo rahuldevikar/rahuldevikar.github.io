@@ -74,26 +74,14 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // ============================
-  // 2. STREAK BADGE & MOTTO
+  // 2. TAGLINE
   // ============================
   const buttonsDiv = profileInner.querySelector('.button-inner') || profileInner.querySelector('div:last-child');
   if (buttonsDiv) {
-    const streakHTML = `
-      <div style="text-align:center">
-        <div class="streak-badge">
-          <span class="fire">🔥</span>
-          <span>Shipping code every day — focus, dedication, never give up</span>
-        </div>
-      </div>
+    const taglineHTML = `
+      <p class="homepage-tagline">"The best time to contribute was yesterday. The second best time is <span style="font-weight:700;font-style:normal;">now</span>."</p>
     `;
-
-    const mottoHTML = `
-      <div class="motto">
-        "The best time to contribute was yesterday. The second best time is <span class="highlight">now</span>."
-      </div>
-    `;
-
-    buttonsDiv.insertAdjacentHTML('afterend', streakHTML + mottoHTML);
+    buttonsDiv.insertAdjacentHTML('afterend', taglineHTML);
   }
 });
 </script>

@@ -77,43 +77,6 @@ body.dark #typing-subtitle .cursor {
 
 
 
-/* --- Streak Indicator --- */
-.streak-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin: 1.5rem auto 0;
-  padding: 0.5rem 1.2rem;
-  border-radius: 50px;
-  background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(59, 130, 246, 0.1));
-  border: 1px solid rgba(34, 197, 94, 0.2);
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--secondary);
-  animation: streakGlow 3s ease-in-out infinite;
-}
-
-body.dark .streak-badge {
-  background: linear-gradient(135deg, rgba(34, 197, 94, 0.12), rgba(96, 165, 250, 0.12));
-  border: 1px solid rgba(34, 197, 94, 0.25);
-}
-
-.streak-badge .fire {
-  animation: fireFlicker 1.5s ease-in-out infinite;
-  font-size: 1.1rem;
-}
-
-@keyframes fireFlicker {
-  0%, 100% { transform: scale(1) rotate(0deg); }
-  25% { transform: scale(1.15) rotate(-5deg); }
-  75% { transform: scale(1.1) rotate(5deg); }
-}
-
-@keyframes streakGlow {
-  0%, 100% { box-shadow: 0 0 8px rgba(34, 197, 94, 0.1); }
-  50% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.2); }
-}
-
 /* --- Button Hover Animations --- */
 .profile .profile_inner .button-inner a {
   transition: all 0.3s ease;
@@ -126,38 +89,27 @@ body.dark .streak-badge {
   box-shadow: 0 4px 15px rgba(59, 130, 246, 0.25);
 }
 
-
-
-/* --- Motivational Quote --- */
-.motto {
+/* --- Homepage Tagline --- */
+.homepage-tagline {
   text-align: center;
-  margin: 1.5rem auto 0;
+  margin: 1.2rem auto 0;
+  padding: 0.6rem 1rem;
+  font-size: 0.88rem;
   font-style: italic;
-  font-size: 0.85rem;
   color: var(--secondary);
+  letter-spacing: 0.02em;
+  max-width: 500px;
   opacity: 0;
-  animation: fadeInMotto 1s ease forwards;
-  animation-delay: 2s;
+  transform: translateY(6px);
+  animation: taglineIn 0.5s ease forwards;
+  animation-delay: 0.3s;
 }
 
-.motto .highlight {
-  font-weight: 700;
-  font-style: normal;
-  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-body.dark .motto .highlight {
-  background: linear-gradient(135deg, #60a5fa, #a78bfa);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-@keyframes fadeInMotto {
-  to { opacity: 1; }
+@keyframes taglineIn {
+  to {
+    opacity: 0.8;
+    transform: translateY(0);
+  }
 }
 
 

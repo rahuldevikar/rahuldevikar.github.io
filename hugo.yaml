@@ -1,0 +1,102 @@
+baseURL: "https://rahuldevikar.github.io/"
+languageCode: en-us
+title: "Rahul Devikar"
+theme: PaperMod
+
+paginate: 10
+
+params:
+  env: production
+  description: "Senior Software Engineer at Microsoft · Open Source Contributor · PSF Member"
+  author: "Rahul Devikar"
+  keywords: ["AI Agents", "Open Source", "Python", "Microsoft", "SDK", "Cloud", "Distributed Systems"]
+
+  # Home page profile mode
+  profileMode:
+    enabled: true
+    title: "Rahul Devikar"
+    subtitle: |
+      Senior Software Engineer @ Microsoft · PSF Member · Building AI agent platforms · Open source contributor to tox, virtualenv & pip · Shipping SDKs across .NET, Python & Node.js
+    imageUrl: "/Image.jpg"
+    imageWidth: 160
+    imageHeight: 160
+    imageTitle: "Rahul Devikar"
+    buttons:
+      - name: "🔧 Open Source"
+        url: /opensource/
+      - name: "🚀 Projects"
+        url: /projects/
+      - name: "📝 Blog"
+        url: /posts/
+      - name: "📄 CV"
+        url: /cv/
+
+  # Social icons
+  socialIcons:
+    - name: email
+      url: "mailto:rahuldevikar5512@gmail.com"
+    - name: github
+      url: "https://github.com/rahuldevikar"
+    - name: github
+      url: "https://github.com/rahuldevikar761"
+      title: "GitHub (Microsoft/CorpNet)"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/rahul-devikar"
+    - name: rss
+      url: "index.xml"
+
+  # Theme settings
+  showBreadCrumbs: true
+  showReadingTime: true
+  showShareButtons: false
+  showPostNavLinks: true
+  showCodeCopyButtons: true
+  defaultTheme: auto
+  showToc: true
+
+  # Search
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: ["title", "permalink", "summary", "content"]
+
+  # Home info (fallback)
+  homeInfoParams:
+    Title: "Hey, I'm Rahul 👋"
+    Content: "Senior Software Engineer at Microsoft · Building AI agent platforms & contributing to open source"
+
+menu:
+  main:
+    - name: About
+      url: /
+      weight: 1
+    - name: Open Source
+      url: /opensource/
+      weight: 2
+    - name: Projects
+      url: /projects/
+      weight: 3
+    - name: Blog
+      url: /posts/
+      weight: 4
+    - name: CV
+      url: /cv/
+      weight: 5
+    - name: Search
+      url: /search/
+      weight: 6
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

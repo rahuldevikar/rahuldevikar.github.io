@@ -1,0 +1,163 @@
+/* ============================================
+   HOMEPAGE ANIMATION — Focus, Dedication, Never Give Up
+   ============================================ */
+
+/* --- Profile Image Glow Animation --- */
+.profile .profile_inner img {
+  border-radius: 50%;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  object-fit: cover;
+  animation: profilePulse 4s ease-in-out infinite, profileFloat 6s ease-in-out infinite;
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3), 0 0 60px rgba(59, 130, 246, 0.1);
+  transition: all 0.4s ease;
+}
+
+body.dark .profile .profile_inner img {
+  box-shadow: 0 0 25px rgba(96, 165, 250, 0.4), 0 0 80px rgba(96, 165, 250, 0.15);
+}
+
+.profile .profile_inner img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 35px rgba(59, 130, 246, 0.5), 0 0 100px rgba(59, 130, 246, 0.2);
+}
+
+@keyframes profilePulse {
+  0%, 100% { border-color: rgba(59, 130, 246, 0.4); }
+  50% { border-color: rgba(139, 92, 246, 0.6); }
+}
+
+@keyframes profileFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+
+
+/* --- Typing Cursor for Subtitle --- */
+#typing-subtitle {
+  font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', monospace;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  min-height: 5em;
+  color: var(--secondary);
+}
+
+#typing-subtitle .typing-line {
+  display: block;
+  opacity: 0;
+  animation: fadeInLine 0.5s ease forwards;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#typing-subtitle .cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  background-color: #3b82f6;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  animation: blink 0.8s step-end infinite;
+}
+
+body.dark #typing-subtitle .cursor {
+  background-color: #60a5fa;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes fadeInLine {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* --- Streak Indicator --- */
+.streak-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.5rem auto 0;
+  padding: 0.5rem 1.2rem;
+  border-radius: 50px;
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(59, 130, 246, 0.1));
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--secondary);
+  animation: streakGlow 3s ease-in-out infinite;
+}
+
+body.dark .streak-badge {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.12), rgba(96, 165, 250, 0.12));
+  border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.streak-badge .fire {
+  animation: fireFlicker 1.5s ease-in-out infinite;
+  font-size: 1.1rem;
+}
+
+@keyframes fireFlicker {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.15) rotate(-5deg); }
+  75% { transform: scale(1.1) rotate(5deg); }
+}
+
+@keyframes streakGlow {
+  0%, 100% { box-shadow: 0 0 8px rgba(34, 197, 94, 0.1); }
+  50% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.2); }
+}
+
+/* --- Button Hover Animations --- */
+.profile .profile_inner .button-inner a {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.profile .profile_inner .button-inner a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.25);
+}
+
+
+
+/* --- Motivational Quote --- */
+.motto {
+  text-align: center;
+  margin: 1.5rem auto 0;
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--secondary);
+  opacity: 0;
+  animation: fadeInMotto 1s ease forwards;
+  animation-delay: 2s;
+}
+
+.motto .highlight {
+  font-weight: 700;
+  font-style: normal;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+body.dark .motto .highlight {
+  background: linear-gradient(135deg, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes fadeInMotto {
+  to { opacity: 1; }
+}
+
+

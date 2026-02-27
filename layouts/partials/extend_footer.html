@@ -1,0 +1,99 @@
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  // Only run on homepage
+  const profileInner = document.querySelector('.profile_inner');
+  if (!profileInner) return;
+
+  // ============================
+  // 1. TYPING SUBTITLE EFFECT
+  // ============================
+  const subtitle = profileInner.querySelector('.profile_subtitle');
+  if (subtitle) {
+    const lines = [
+      '> Senior Software Engineer @ Microsoft',
+      '> PSF Member · JOSS Reviewer',
+      '> Maintainer: Agent365 SDKs (.NET, Python, Node.js)',
+      '> Contributor: tox · virtualenv · pip',
+      '> "Focus. Dedicate. Never give up." 🔥'
+    ];
+
+    subtitle.innerHTML = '<div id="typing-subtitle"></div>';
+    const typingEl = document.getElementById('typing-subtitle');
+    let lineIndex = 0;
+    let charIndex = 0;
+    let currentLine = null;
+
+    function typeLine() {
+      if (lineIndex >= lines.length) {
+        // Restart after pause
+        setTimeout(() => {
+          typingEl.innerHTML = '';
+          lineIndex = 0;
+          charIndex = 0;
+          currentLine = null;
+          typeLine();
+        }, 4000);
+        return;
+      }
+
+      if (charIndex === 0) {
+        currentLine = document.createElement('span');
+        currentLine.className = 'typing-line';
+        currentLine.style.animationDelay = '0s';
+        typingEl.appendChild(currentLine);
+      }
+
+      const line = lines[lineIndex];
+      if (charIndex < line.length) {
+        // Remove old cursor
+        const oldCursor = currentLine.querySelector('.cursor');
+        if (oldCursor) oldCursor.remove();
+
+        // Add character
+        currentLine.insertAdjacentText('beforeend', line[charIndex]);
+
+        // Add cursor
+        const cursor = document.createElement('span');
+        cursor.className = 'cursor';
+        currentLine.appendChild(cursor);
+
+        charIndex++;
+        setTimeout(typeLine, 25 + Math.random() * 35);
+      } else {
+        // Remove cursor from finished line
+        const oldCursor = currentLine.querySelector('.cursor');
+        if (oldCursor) oldCursor.remove();
+
+        lineIndex++;
+        charIndex = 0;
+        setTimeout(typeLine, 400);
+      }
+    }
+
+    setTimeout(typeLine, 800);
+  }
+
+  // ============================
+  // 2. STREAK BADGE & MOTTO
+  // ============================
+  const buttonsDiv = profileInner.querySelector('.button-inner') || profileInner.querySelector('div:last-child');
+  if (buttonsDiv) {
+    const streakHTML = `
+      <div style="text-align:center">
+        <div class="streak-badge">
+          <span class="fire">🔥</span>
+          <span>Shipping code every day — focus, dedication, never give up</span>
+        </div>
+      </div>
+    `;
+
+    const mottoHTML = `
+      <div class="motto">
+        "The best time to contribute was yesterday. The second best time is <span class="highlight">now</span>."
+      </div>
+    `;
+
+    buttonsDiv.insertAdjacentHTML('afterend', streakHTML + mottoHTML);
+  }
+});
+</script>
